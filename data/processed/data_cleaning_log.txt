@@ -1,0 +1,7 @@
+DATA CLEANING LOG
+=================
+- Removed 146 exact duplicate rows.
+- Removed 19 rows with an impossible 0mm dimension.
+- Removed 3 rows with implausible dimensions (>15mm, almost certainly decimal-place data-entry errors).
+- Removed 0 rows with an out-of-range depth%.
+- Rows before cleaning: 53940 | after cleaning: 53772 (168 removed, 0.31%).

@@ -1,0 +1,26 @@
+carat,cut,color,clarity,price,predicted_price,value_score,deal_label
+1.27,Premium,H,SI2,2845,5405.56,0.4737,Smart Buy
+1.03,Fair,E,I1,1262,2182.94,0.4219,Smart Buy
+1.5,Good,G,I1,3179,5119.01,0.379,Smart Buy
+1.05,Ideal,I,VS2,3428,5366.82,0.3613,Smart Buy
+1.2,Ideal,G,VS1,5766,8988.93,0.3585,Smart Buy
+0.92,Ideal,D,SI2,2840,4395.3,0.3539,Smart Buy
+1.01,Fair,D,SI2,3003,4638.0,0.3525,Smart Buy
+1.66,Premium,I,SI2,5310,8174.39,0.3504,Smart Buy
+1.5,Premium,D,I1,3780,5792.48,0.3474,Smart Buy
+1.23,Ideal,G,SI2,3788,5784.17,0.3451,Smart Buy
+1.07,Ideal,H,SI1,3415,5211.87,0.3448,Smart Buy
+2.0,Good,D,SI2,10528,16057.7,0.3444,Smart Buy
+1.61,Premium,F,SI1,8024,12154.82,0.3399,Smart Buy
+1.02,Ideal,H,SI2,2856,4320.84,0.339,Smart Buy
+1.2,Premium,F,I1,2360,3566.27,0.3382,Smart Buy
+0.31,Premium,G,VS2,435,651.38,0.3322,Smart Buy
+1.5,Premium,H,I1,3599,5349.49,0.3272,Smart Buy
+1.73,Premium,H,SI2,6968,10259.53,0.3208,Smart Buy
+1.5,Premium,E,I1,4032,5860.38,0.312,Smart Buy
+1.0,Premium,H,I1,1932,2803.44,0.3108,Smart Buy
+2.49,Fair,J,I1,6289,9112.9,0.3099,Smart Buy
+1.1,Ideal,H,VS2,4048,5830.67,0.3057,Smart Buy
+0.9,Premium,D,SI1,3013,4337.13,0.3053,Smart Buy
+1.0,Premium,F,SI1,3528,5078.27,0.3053,Smart Buy
+1.01,Premium,H,SI1,3224,4637.95,0.3049,Smart Buy

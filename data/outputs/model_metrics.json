@@ -1,0 +1,20 @@
+{
+  "results": {
+    "Linear Regression": {
+      "R2": 0.9021,
+      "RMSE": 1232.91,
+      "MAE": 854.99
+    },
+    "Decision Tree": {
+      "R2": 0.9765,
+      "RMSE": 604.22,
+      "MAE": 327.51
+    },
+    "Random Forest": {
+      "R2": 0.9819,
+      "RMSE": 530.0,
+      "MAE": 276.74
+    }
+  },
+  "best_model": "Random Forest"
+}
